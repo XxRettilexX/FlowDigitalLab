@@ -19,7 +19,7 @@ const ICONS = [
 export async function generateMetadata({ params }: PrivacyPageProps): Promise<Metadata> {
     const { locale } = await params;
     const t = await getTranslations({ locale, namespace: 'legal.privacy' });
-    return buildMetadata({ locale, path: '/privacy', title: t('seoTitle') });
+    return buildMetadata({ locale, href: '/privacy', title: t('seoTitle') });
 }
 
 export default async function PrivacyPage({ params }: PrivacyPageProps) {

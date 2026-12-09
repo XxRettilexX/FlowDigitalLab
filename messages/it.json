@@ -3,7 +3,538 @@
     "whatsappCta": "Contattaci su WhatsApp",
     "whatsappMessage": "Ciao, vorrei informazioni su...",
     "readMore": "Leggi di più",
-    "allCategory": "Tutti"
+    "allCategory": "Tutti",
+    "skipToContent": "Vai al contenuto",
+    "learnMore": "Scopri di più",
+    "backTo": "Torna a"
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Servizi",
+    "projects": "Progetti",
+    "about": "Chi siamo",
+    "contact": "Contatti",
+    "blog": "Blog",
+    "cta": "Parliamo del progetto",
+    "mainLabel": "Navigazione principale",
+    "menu": "Apri il menu",
+    "close": "Chiudi il menu",
+    "mobileLabel": "Menu di navigazione"
+  },
+  "hero": {
+    "label": "Digital Creative & Technology Studio",
+    "line1": "Progettiamo.",
+    "line2": "Costruiamo.",
+    "line3": "Diamo flusso.",
+    "subtitle": "Progettiamo identità digitali, esperienze web e soluzioni tecnologiche che trasformano le idee in risultati concreti.",
+    "ctaPrimary": "Parliamo del tuo progetto",
+    "ctaSecondary": "Scopri cosa facciamo",
+    "disciplinesLabel": "Discipline",
+    "disciplines": [
+      "Branding & Identity",
+      "Web Design & UX",
+      "Web Development",
+      "Software & Automation",
+      "AI & Innovation"
+    ]
+  },
+  "manifesto": {
+    "label": "Manifesto",
+    "title": "Le idee hanno bisogno della tecnologia giusta per diventare realtà.",
+    "text": "Non separiamo chi pensa da chi costruisce. Strategia, design e sviluppo lavorano nello stesso team, sullo stesso obiettivo: un'esperienza digitale che funziona, si capisce e si può misurare.",
+    "pillars": [
+      {
+        "title": "Strategia",
+        "text": "Partiamo da obiettivi, pubblico e vincoli reali. Poi decidiamo cosa costruire, e cosa no."
+      },
+      {
+        "title": "Design",
+        "text": "Identità e interfacce progettate insieme, con un sistema coerente dal logo al bottone."
+      },
+      {
+        "title": "Sviluppo",
+        "text": "Codice pulito, veloce e accessibile. Quello che viene disegnato è quello che va online."
+      }
+    ]
+  },
+  "services": {
+    "label": "Servizi",
+    "title": "Cinque discipline. Un unico flusso.",
+    "intro": "Dalla marca al software: ogni servizio funziona da solo, ma rende di più insieme agli altri.",
+    "viewAll": "Tutti i servizi",
+    "deliverables": "Cosa include",
+    "items": [
+      {
+        "slug": "branding",
+        "title": "Branding & Digital Identity",
+        "short": "Identità visiva, brand strategy, design system e comunicazione digitale.",
+        "tags": [
+          "Identità visiva",
+          "Brand strategy",
+          "Design system",
+          "Comunicazione digitale"
+        ]
+      },
+      {
+        "slug": "web-design",
+        "title": "Web Design & UX",
+        "short": "Interfacce, UX/UI design, siti web e landing page orientate alla conversione.",
+        "tags": [
+          "UX/UI design",
+          "Siti web",
+          "Landing page",
+          "Prototipi"
+        ]
+      },
+      {
+        "slug": "development",
+        "title": "Web Development",
+        "short": "Sviluppo frontend, backend, piattaforme web e applicazioni personalizzate.",
+        "tags": [
+          "Frontend",
+          "Backend",
+          "Piattaforme web",
+          "Applicazioni custom"
+        ]
+      },
+      {
+        "slug": "software",
+        "title": "Software & Automation",
+        "short": "Software gestionali, SaaS, integrazioni API e automazioni aziendali.",
+        "tags": [
+          "Gestionali",
+          "SaaS",
+          "Integrazioni API",
+          "Automazioni"
+        ]
+      },
+      {
+        "slug": "ai",
+        "title": "AI & Digital Innovation",
+        "short": "Soluzioni basate su intelligenza artificiale e ottimizzazione dei processi digitali.",
+        "tags": [
+          "Assistenti AI",
+          "Automazione intelligente",
+          "Ottimizzazione dei processi"
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "label": "Progetti selezionati",
+    "title": "Il lavoro, raccontato per intero.",
+    "intro": "Ogni progetto verrà presentato con il problema affrontato, la soluzione realizzata, le tecnologie usate e, quando verificabili, i risultati.",
+    "emptyBadge": "In arrivo",
+    "emptyTitle": "Stiamo costruendo il portfolio",
+    "emptyText": "Non pubblichiamo esempi inventati, clienti fittizi o metriche non verificabili. I primi casi studio compariranno qui quando saranno pronti.",
+    "formatLabel": "Come presenteremo ogni progetto",
+    "fields": [
+      {
+        "key": "Problema",
+        "text": "Che cosa non funzionava e perché contava."
+      },
+      {
+        "key": "Soluzione",
+        "text": "Cosa abbiamo progettato e costruito."
+      },
+      {
+        "key": "Tecnologie",
+        "text": "Lo stack e gli strumenti utilizzati."
+      },
+      {
+        "key": "Risultati",
+        "text": "Solo dati verificabili."
+      }
+    ],
+    "cta": "Tutti i progetti",
+    "ctaContact": "Hai un progetto in mente?",
+    "fieldsHeading": "Struttura di un caso studio"
+  },
+  "process": {
+    "label": "Il nostro processo",
+    "title": "Cinque passi, dalla prima call al dopo lancio.",
+    "intro": "Un metodo semplice e trasparente: sai sempre dove siamo e cosa arriva dopo.",
+    "steps": [
+      {
+        "title": "Discover",
+        "text": "Analisi, ascolto e comprensione degli obiettivi."
+      },
+      {
+        "title": "Strategize",
+        "text": "Definizione della direzione e della soluzione."
+      },
+      {
+        "title": "Design",
+        "text": "Progettazione dell'esperienza e dell'identità."
+      },
+      {
+        "title": "Develop",
+        "text": "Implementazione e sviluppo tecnologico."
+      },
+      {
+        "title": "Launch & Evolve",
+        "text": "Pubblicazione, monitoraggio e miglioramento."
+      }
+    ]
+  },
+  "cta": {
+    "title1": "Hai un'idea?",
+    "title2": "Diamole forma.",
+    "text": "Raccontaci il tuo progetto. Costruiamo insieme il prossimo passo.",
+    "button": "Iniziamo a parlarne"
+  },
+  "footer": {
+    "tagline": "Trasformiamo le visioni in un flusso digitale.",
+    "description": "Digital Creative & Technology Studio. Branding, web, software e AI per progetti che vogliono funzionare davvero.",
+    "navHeading": "Navigazione",
+    "servicesHeading": "Servizi",
+    "contactHeading": "Contatti",
+    "legalHeading": "Legale",
+    "location": "Italia, lavoriamo da remoto",
+    "rights": "Tutti i diritti riservati.",
+    "privacy": "Privacy Policy",
+    "terms": "Termini & Condizioni",
+    "cookie": "Cookie Policy",
+    "owner": "di Vito Strisciuglio, Bari",
+    "social": "Social",
+    "whatsapp": "WhatsApp"
+  },
+  "home": {
+    "seoTitle": "Digital Creative & Technology Studio: branding, web, software e AI",
+    "seoDescription": "Flow Digital Lab è uno studio creativo e tecnologico: brand identity, web design, sviluppo, software su misura e AI. Parliamo del tuo progetto."
+  },
+  "servicesPage": {
+    "seoTitle": "Servizi: branding, web design, sviluppo, software e AI",
+    "seoDescription": "Cinque servizi integrati: brand identity, web design e UX, web development, software e automazioni, AI. Scopri cosa include ciascuno.",
+    "label": "Servizi",
+    "title": "Strategia, design e tecnologia nello stesso studio.",
+    "lead": "Lavoriamo su un singolo servizio o su tutto il percorso, dall'identità al software. Scegli da dove partire.",
+    "processCta": "Hai dubbi su da dove iniziare? Raccontaci l'obiettivo e ti indichiamo il percorso più semplice."
+  },
+  "servicePages": {
+    "labels": {
+      "index": "Servizio",
+      "whatWeDo": "Cosa facciamo",
+      "when": "Quando ha senso",
+      "tools": "Strumenti e ambiti",
+      "others": "Altri servizi",
+      "process": "Come lavoriamo",
+      "processText": "Ogni progetto segue lo stesso processo in cinque passi, adattato alla tua situazione.",
+      "all": "Tutti i servizi"
+    },
+    "branding": {
+      "seoTitle": "Branding & Digital Identity: identità visiva e brand strategy",
+      "seoDescription": "Brand strategy, identità visiva, design system e comunicazione digitale. Un'identità coerente dal logo al sito.",
+      "title": "Un'identità che si riconosce. Ovunque.",
+      "lead": "Logo, sistema visivo e voce del brand, progettati per funzionare sullo schermo prima ancora che sulla carta.",
+      "deliverables": [
+        {
+          "title": "Brand strategy",
+          "text": "Posizionamento, valori e tono di voce: la base su cui poggia ogni scelta visiva."
+        },
+        {
+          "title": "Identità visiva",
+          "text": "Logo, palette, tipografia e regole d'uso, in versione chiara e scura."
+        },
+        {
+          "title": "Design system",
+          "text": "Token, componenti e linee guida per mantenere coerenza tra sito, prodotto e comunicazione."
+        },
+        {
+          "title": "Comunicazione digitale",
+          "text": "Template e asset per social, presentazioni e materiali online."
+        }
+      ],
+      "when": [
+        "Stai lanciando un'attività e vuoi partire con un'immagine solida.",
+        "Il tuo brand è cresciuto, ma comunicazione e prodotto non si somigliano più.",
+        "Devi rinnovare un logo senza perdere ciò che ti rende riconoscibile."
+      ],
+      "tools": [
+        "Figma",
+        "SVG",
+        "Design token",
+        "Brand guidelines"
+      ],
+      "cta": "Parliamo della tua identità"
+    },
+    "web-design": {
+      "seoTitle": "Web Design & UX: siti e landing page orientati alla conversione",
+      "seoDescription": "UX/UI design, siti web e landing page progettati per portare richieste, vendite e prenotazioni.",
+      "title": "Interfacce che guidano all'azione.",
+      "lead": "Progettiamo siti e landing page partendo da chi li usa e da cosa deve succedere dopo: una richiesta, un acquisto, una prenotazione.",
+      "deliverables": [
+        {
+          "title": "UX e architettura dell'informazione",
+          "text": "Mappa del sito, percorsi utente e gerarchia dei contenuti."
+        },
+        {
+          "title": "UI design",
+          "text": "Layout, tipografia e componenti responsive, dal mobile al desktop."
+        },
+        {
+          "title": "Siti web e landing page",
+          "text": "Pagine progettate per convertire, con CTA chiare e form essenziali."
+        },
+        {
+          "title": "Prototipi",
+          "text": "Prototipi cliccabili da validare prima di scrivere codice."
+        }
+      ],
+      "when": [
+        "Il sito attuale non genera richieste.",
+        "Devi lanciare una campagna e ti serve una landing dedicata.",
+        "Vuoi un design system riutilizzabile per le prossime pagine."
+      ],
+      "tools": [
+        "Figma",
+        "Prototipazione",
+        "Accessibilità WCAG",
+        "Ottimizzazione della conversione"
+      ],
+      "cta": "Progettiamo il tuo sito"
+    },
+    "development": {
+      "seoTitle": "Web Development: siti, piattaforme e applicazioni su misura",
+      "seoDescription": "Sviluppo frontend e backend con Next.js, React e TypeScript. Performance, SEO tecnica e accessibilità curate.",
+      "title": "Codice pulito, veloce, accessibile.",
+      "lead": "Sviluppiamo siti, piattaforme e applicazioni web con uno stack moderno, curando performance, SEO tecnica e manutenibilità.",
+      "deliverables": [
+        {
+          "title": "Frontend",
+          "text": "Interfacce in React e Next.js, responsive e accessibili."
+        },
+        {
+          "title": "Backend e API",
+          "text": "Logica applicativa, database e API costruiti sulle tue esigenze."
+        },
+        {
+          "title": "Piattaforme web",
+          "text": "Siti editoriali, e-commerce e portali con contenuti gestibili."
+        },
+        {
+          "title": "Performance e SEO tecnica",
+          "text": "Core Web Vitals, dati strutturati, sitemap e analytics configurati."
+        }
+      ],
+      "when": [
+        "Hai un sito lento o difficile da aggiornare.",
+        "Ti serve una piattaforma con logiche specifiche.",
+        "Vuoi passare da un template a una base di codice tua."
+      ],
+      "tools": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Node.js"
+      ],
+      "cta": "Raccontaci cosa vuoi costruire"
+    },
+    "software": {
+      "seoTitle": "Software & Automation: gestionali, SaaS e integrazioni API",
+      "seoDescription": "Software gestionali, SaaS, integrazioni API e automazioni che sostituiscono i passaggi manuali con flussi affidabili.",
+      "title": "Software su misura per i tuoi processi.",
+      "lead": "Gestionali, SaaS e integrazioni che sostituiscono fogli di calcolo e passaggi manuali con flussi affidabili.",
+      "deliverables": [
+        {
+          "title": "Software gestionali",
+          "text": "Strumenti interni costruiti sui processi reali dell'azienda."
+        },
+        {
+          "title": "SaaS",
+          "text": "Dal prototipo al prodotto: autenticazione, abbonamenti, dashboard."
+        },
+        {
+          "title": "Integrazioni API",
+          "text": "Collegamento tra gestionali, CRM, e-commerce e servizi esterni."
+        },
+        {
+          "title": "Automazioni",
+          "text": "Eliminiamo i compiti ripetitivi: notifiche, report, sincronizzazioni."
+        }
+      ],
+      "when": [
+        "Usi più strumenti che non comunicano tra loro.",
+        "Un processo manuale ti costa tempo ogni settimana.",
+        "Hai un'idea di prodotto e vuoi un MVP solido."
+      ],
+      "tools": [
+        "API REST",
+        "Webhook",
+        "Database",
+        "Cloud"
+      ],
+      "cta": "Analizziamo i tuoi processi"
+    },
+    "ai": {
+      "seoTitle": "AI & Digital Innovation: intelligenza artificiale per i processi digitali",
+      "seoDescription": "Assistenti, automazione intelligente e ottimizzazione dei processi con intelligenza artificiale, con obiettivi misurabili.",
+      "title": "L'AI dove serve, non dove fa scena.",
+      "lead": "Integriamo l'intelligenza artificiale nei processi digitali per risparmiare tempo e migliorare la qualità del lavoro, con obiettivi misurabili.",
+      "deliverables": [
+        {
+          "title": "Assistenti e chatbot",
+          "text": "Assistenti che rispondono usando i tuoi contenuti, per supporto clienti e uso interno."
+        },
+        {
+          "title": "Automazione intelligente",
+          "text": "Classificazione, estrazione di dati e generazione di contenuti dentro i tuoi flussi."
+        },
+        {
+          "title": "Analisi e ottimizzazione",
+          "text": "Individuiamo dove l'AI porta valore reale e dove no."
+        },
+        {
+          "title": "Integrazione responsabile",
+          "text": "Attenzione a privacy, costi di utilizzo e supervisione umana."
+        }
+      ],
+      "when": [
+        "Vuoi capire concretamente cosa può fare l'AI per la tua attività.",
+        "Hai attività ripetitive su testi, documenti o richieste.",
+        "Vuoi un assistente che risponda con le tue informazioni."
+      ],
+      "tools": [
+        "Modelli linguistici",
+        "RAG",
+        "API",
+        "Automazione dei flussi"
+      ],
+      "cta": "Valutiamo un caso d'uso"
+    }
+  },
+  "projectsPage": {
+    "seoTitle": "Progetti: portfolio e open source",
+    "seoDescription": "Il portfolio di Flow Digital Lab è in costruzione: i casi studio verranno pubblicati con problema, soluzione, tecnologie e risultati verificabili.",
+    "label": "Progetti",
+    "title": "Casi studio, senza finzioni.",
+    "lead": "Preferiamo mostrare pochi lavori veri che molti esempi inventati. Qui trovi come li presenteremo e dove seguire gli aggiornamenti.",
+    "openSourceTitle": "Nel frattempo: codice aperto",
+    "openSourceText": "Componenti, template e strumenti pubblici si trovano su GitHub.",
+    "githubCta": "Vai su GitHub",
+    "instagramTitle": "Aggiornamenti",
+    "instagramText": "I nuovi lavori escono prima su Instagram.",
+    "instagramCta": "Seguici su Instagram"
+  },
+  "aboutPage": {
+    "seoTitle": "Chi siamo: uno studio creativo e tecnologico",
+    "seoDescription": "Flow Digital Lab unisce strategia, design e sviluppo in un unico studio. Scopri il nostro approccio e i principi con cui lavoriamo.",
+    "label": "Chi siamo",
+    "title": "Uno studio dove chi progetta e chi sviluppa lavora insieme.",
+    "lead": "Flow Digital Lab è un Digital Creative & Technology Studio con base a Bari. Lavoriamo da remoto con clienti in tutta Italia, unendo identità, web e software in un unico flusso.",
+    "principlesLabel": "Principi",
+    "principlesTitle": "Come lavoriamo, e perché.",
+    "principles": [
+      {
+        "title": "Precisione",
+        "text": "Dettagli curati, scelte motivate, niente di decorativo che non serva."
+      },
+      {
+        "title": "Competenza tecnologica",
+        "text": "Progettiamo sapendo come verrà costruito, e costruiamo sapendo a cosa serve."
+      },
+      {
+        "title": "Creatività",
+        "text": "Idee originali, non template riadattati: ogni progetto parte da un foglio bianco."
+      },
+      {
+        "title": "Affidabilità",
+        "text": "Tempi e costi chiari, comunicazione diretta, consegne verificabili."
+      },
+      {
+        "title": "Innovazione",
+        "text": "Adottiamo nuovi strumenti, AI compresa, quando migliorano davvero il risultato."
+      },
+      {
+        "title": "Attenzione ai risultati",
+        "text": "Misuriamo ciò che conta: richieste, tempi di caricamento, conversioni."
+      }
+    ],
+    "factsLabel": "In breve",
+    "facts": [
+      {
+        "key": "Sede",
+        "value": "Bari, Italia"
+      },
+      {
+        "key": "Modalità",
+        "value": "Da remoto, in tutta Italia"
+      },
+      {
+        "key": "Lingue",
+        "value": "Italiano, inglese"
+      },
+      {
+        "key": "Risposta",
+        "value": "Entro 24 ore"
+      }
+    ],
+    "factsIntro": "Studio di Vito Strisciuglio.",
+    "ctaTitle": "Vuoi capire se siamo la scelta giusta?",
+    "ctaText": "Una conversazione di mezz'ora basta per capirlo, senza impegno."
+  },
+  "contactPage": {
+    "seoTitle": "Contatti: parliamo del tuo progetto",
+    "seoDescription": "Raccontaci il tuo progetto: branding, web, software o AI. Rispondiamo entro 24 ore.",
+    "label": "Contatti",
+    "title": "Raccontaci il tuo progetto.",
+    "lead": "Più dettagli ci dai, più la risposta sarà utile. Rispondiamo entro 24 ore.",
+    "directTitle": "Contatto diretto",
+    "methods": {
+      "email": "Email",
+      "whatsapp": "WhatsApp",
+      "instagram": "Instagram",
+      "location": "Sede",
+      "locationValue": "Bari, Italia. Lavoriamo da remoto."
+    },
+    "hoursTitle": "Orari",
+    "hours": [
+      "Lun - Ven: 9:00 - 18:00",
+      "Sabato: su appuntamento",
+      "Domenica: chiuso"
+    ],
+    "form": {
+      "nameLabel": "Nome",
+      "emailLabel": "Email",
+      "companyLabel": "Azienda",
+      "optional": "facoltativo",
+      "typeLabel": "Tipologia di progetto",
+      "typePlaceholder": "Seleziona",
+      "types": {
+        "branding": "Branding & identità",
+        "web-design": "Web design & UX",
+        "development": "Web development",
+        "software": "Software & automazioni",
+        "ai": "AI & innovazione",
+        "other": "Non lo so ancora / altro"
+      },
+      "budgetLabel": "Budget indicativo",
+      "budgetPlaceholder": "Preferisco non indicarlo",
+      "budgets": {
+        "lt-3k": "Meno di 3.000 €",
+        "3k-8k": "3.000 - 8.000 €",
+        "8k-20k": "8.000 - 20.000 €",
+        "gt-20k": "Oltre 20.000 €",
+        "tbd": "Da definire"
+      },
+      "messageLabel": "Descrizione del progetto",
+      "messageHint": "Obiettivi, tempi, riferimenti che ti piacciono: anche poche righe.",
+      "privacyPrefix": "Ho letto e accetto la",
+      "privacyLink": "Privacy Policy",
+      "privacySuffix": "e acconsento al trattamento dei dati per essere ricontattato.",
+      "submit": "Invia la richiesta",
+      "submitting": "Invio in corso...",
+      "success": "Richiesta inviata. Ti rispondiamo entro 24 ore.",
+      "error": "Non siamo riusciti a inviare il messaggio. Riprova tra poco oppure scrivici a",
+      "rateLimited": "Troppi tentativi ravvicinati. Attendi un minuto e riprova.",
+      "validation": {
+        "nameMin": "Inserisci il tuo nome (almeno 2 caratteri).",
+        "emailInvalid": "Inserisci un indirizzo email valido.",
+        "typeRequired": "Seleziona una tipologia di progetto.",
+        "messageMin": "Descrivi il progetto in almeno 20 caratteri.",
+        "privacyRequired": "Per inviare devi accettare la Privacy Policy."
+      }
+    }
   },
   "theme": {
     "light": "Chiaro",
@@ -14,202 +545,6 @@
     "switchLabel": "Cambia lingua",
     "it": "Italiano",
     "en": "Inglese"
-  },
-  "nav": {
-    "home": "Home",
-    "servizi": "Servizi",
-    "progetti": "Progetti",
-    "blog": "Blog",
-    "contatti": "Contatti",
-    "contactCta": "Contattaci"
-  },
-  "hero": {
-    "badge": "Web agency per PMI italiane",
-    "titleLine1": "Siti web e brand che portano",
-    "titleAccent": "clienti",
-    "titleLine2Full": "clienti alla tua attività.",
-    "subtitle": "Progettiamo e sviluppiamo il tuo sito, la tua identità visiva e la strategia per farti trovare online. Rispondiamo entro 24 ore.",
-    "ctaPrimary": "Richiedi un preventivo gratuito",
-    "ctaSecondary": "Vedi i servizi",
-    "stats": [
-      {
-        "value": "24 h",
-        "label": "Per rispondere alla tua richiesta"
-      },
-      {
-        "value": "2",
-        "label": "Round di revisioni sul design"
-      },
-      {
-        "value": "Italia",
-        "label": "Lavoriamo da remoto"
-      }
-    ]
-  },
-  "services": {
-    "heading": "Cosa",
-    "headingAccent": "facciamo",
-    "subtitle": "Tre servizi. Per ognuno trovi cosa ricevi.",
-    "items": [
-      {
-        "title": "Siti web",
-        "description": "Sito vetrina o e-commerce in Next.js, veloce da mobile, con SEO di base e accessibilità curata. Lo consegniamo online, con analytics configurato.",
-        "features": [
-          "Design su misura",
-          "Sviluppo in Next.js",
-          "SEO tecnica",
-          "Formazione all'uso"
-        ]
-      },
-      {
-        "title": "Brand identity",
-        "description": "Logo, palette, tipografia e un manuale d'uso di poche pagine, così ogni materiale sembra fatto dalla stessa mano.",
-        "features": [
-          "Logo",
-          "Palette e tipografia",
-          "Manuale d'uso"
-        ]
-      },
-      {
-        "title": "Strategia digitale",
-        "description": "Un piano su misura: quali canali usare, cosa pubblicare, cosa misurare.",
-        "features": [
-          "Analisi dei canali",
-          "Piano editoriale",
-          "Analytics e KPI"
-        ]
-      }
-    ]
-  },
-  "manifesto": {
-    "heading": "Dopo il lancio",
-    "headingAccent": "il lavoro continua",
-    "text": "Un sito non finisce al lancio. Dopo il go-live lo misuriamo, lo correggiamo e lo aggiorniamo con te, perché i clienti e il mercato cambiano. Per questo lavoriamo a fasi brevi e ti mostriamo i risultati a ogni passo.",
-    "ctaText": "Hai un progetto? Raccontacelo in 2 minuti.",
-    "ctaButton": "Scrivici"
-  },
-  "footer": {
-    "tagline": "Siti web, brand e strategia digitale per PMI italiane.",
-    "navHeading": "Navigazione",
-    "servicesHeading": "Servizi",
-    "contactHeading": "Contatti",
-    "location": "Italia",
-    "rights": "Tutti i diritti riservati.",
-    "privacy": "Privacy Policy",
-    "terms": "Termini & Condizioni",
-    "cookie": "Cookie Policy",
-    "owner": "di Vito Strisciuglio, Bari"
-  },
-  "home": {
-    "seoTitle": "Web agency per PMI: siti web, brand e strategia",
-    "seoDescription": "Flow Digital Lab progetta siti web, brand identity e strategie digitali per PMI italiane. Preventivo gratuito, risposta entro 24 ore."
-  },
-  "serviziPage": {
-    "seoTitle": "Servizi: siti web, brand identity e strategia digitale",
-    "seoDescription": "Siti web in Next.js, brand identity e strategia digitale per PMI italiane. Vedi cosa ricevi in ogni fase del progetto.",
-    "title": "I Nostri",
-    "titleAccent": "Servizi",
-    "subtitle": "Siti web, brand identity e strategia digitale per PMI italiane",
-    "processHeading": "Come",
-    "processHeadingAccent": "lavoriamo",
-    "processSubtitle": "Quattro fasi. A ognuna consegniamo qualcosa.",
-    "steps": [
-      {
-        "title": "Discovery",
-        "timing": "Giorni 1-3",
-        "description": "Una call e un questionario.",
-        "output": "Obiettivi, pubblico e sitemap concordati."
-      },
-      {
-        "title": "Design",
-        "timing": "Settimane 1-2",
-        "description": "Mockup delle pagine chiave.",
-        "output": "Due round di revisioni."
-      },
-      {
-        "title": "Sviluppo e test",
-        "timing": "",
-        "description": "Costruiamo e testiamo su mobile e desktop.",
-        "output": "Un'anteprima online."
-      },
-      {
-        "title": "Lancio e supporto",
-        "timing": "",
-        "description": "Messa online e configurazione degli analytics.",
-        "output": "Assistenza dopo il lancio, come da preventivo."
-      }
-    ],
-    "receive": "Tu ricevi"
-  },
-  "progettiPage": {
-    "seoTitle": "Progetti e open source",
-    "seoDescription": "Il portfolio di Flow Digital Lab è in costruzione. Intanto trovi i nostri progetti open source su GitHub.",
-    "title": "I Nostri",
-    "titleAccent": "Progetti",
-    "subtitle": "Il portfolio è in costruzione: i primi lavori compariranno qui.",
-    "githubHeading": "Il nostro codice è su GitHub",
-    "githubText": "I progetti pubblici sono su GitHub: componenti, template e strumenti che puoi usare e migliorare.",
-    "githubCta": "Visita il nostro GitHub",
-    "buildHeading": "Cosa",
-    "buildHeadingAccent": "Costruiamo",
-    "build": [
-      {
-        "title": "Siti web",
-        "description": "Landing page, portfolio e siti aziendali veloci da mobile."
-      },
-      {
-        "title": "Web app",
-        "description": "Applicazioni web interattive con React e TypeScript."
-      },
-      {
-        "title": "Open source",
-        "description": "Componenti, template e strumenti che condividiamo."
-      }
-    ],
-    "comingSoonBadge": "In arrivo",
-    "comingSoonTitle": "Stiamo costruendo il portfolio",
-    "comingSoonText": "Non pubblichiamo esempi inventati. I lavori veri compariranno qui, e gli aggiornamenti escono prima su Instagram.",
-    "comingSoonCta": "Seguici su Instagram"
-  },
-  "contattiPage": {
-    "seoTitle": "Contatti e preventivo gratuito",
-    "seoDescription": "Raccontaci il tuo progetto. Flow Digital Lab ti risponde entro 24 ore con un preventivo gratuito per siti web, brand e strategia.",
-    "title": "Contattaci",
-    "subtitle": "Raccontacelo in 2 minuti. Rispondiamo entro 24 ore.",
-    "infoTitle": "Parliamo del tuo progetto",
-    "infoDescription": "Scrivici cosa ti serve, anche in poche righe. Ti rispondiamo entro 24 ore.",
-    "methods": {
-      "email": "Email",
-      "whatsapp": "WhatsApp",
-      "location": "Sede",
-      "locationValue": "Italia - Lavoriamo da remoto"
-    },
-    "hoursTitle": "Orari di Lavoro",
-    "hours": [
-      "Lun - Ven: 9:00 - 18:00",
-      "Sabato: Su appuntamento",
-      "Domenica: Chiuso"
-    ],
-    "form": {
-      "nameLabel": "Nome Completo *",
-      "namePlaceholder": "Mario Rossi",
-      "emailLabel": "Email *",
-      "emailPlaceholder": "mario@example.com",
-      "messageLabel": "Messaggio *",
-      "messagePlaceholder": "Raccontaci del tuo progetto...",
-      "privacyLabelPrefix": "Ho letto e accetto la",
-      "privacyLabelLink": "Privacy Policy",
-      "submit": "Invia Messaggio",
-      "submitting": "Invio in corso...",
-      "success": "Messaggio inviato. Ti rispondiamo entro 24 ore.",
-      "error": "Errore nell'invio. Riprova o scrivici su Instagram.",
-      "validation": {
-        "nameMin": "Il nome deve contenere almeno 2 caratteri.",
-        "emailInvalid": "Inserisci un indirizzo email valido.",
-        "messageMin": "Il messaggio deve contenere almeno 10 caratteri.",
-        "privacyRequired": "Devi accettare la Privacy Policy per inviare il messaggio."
-      }
-    }
   },
   "blog": {
     "seoTitle": "Blog - Guide e Approfondimenti",
@@ -373,36 +708,5 @@
         }
       ]
     }
-  },
-  "audit": {
-    "heading": "Audit gratuito del tuo sito",
-    "text": "In 30 minuti ti diciamo cosa rallenta il sito, cosa manca per Google e cosa cambieremmo per primo.",
-    "cta": "Prenota l'audit"
-  },
-  "faq": {
-    "heading": "Domande",
-    "headingAccent": "frequenti",
-    "items": [
-      {
-        "q": "Quanto costa un sito web?",
-        "a": "Dipende da pagine, funzioni e contenuti. Dopo una prima call ti mandiamo un preventivo gratuito con costi e tempi. Si paga il 50% all'inizio e il 50% alla consegna."
-      },
-      {
-        "q": "Quanto tempo serve?",
-        "a": "Dipende dal progetto. Dopo la call la data di consegna è scritta nel preventivo."
-      },
-      {
-        "q": "Cosa succede dopo il lancio?",
-        "a": "Misuriamo i risultati e correggiamo quello che serve. L'assistenza inclusa è indicata nel preventivo."
-      },
-      {
-        "q": "Posso aggiornare i contenuti da solo?",
-        "a": "Sì. Alla consegna ti spieghiamo come modificare testi e immagini, e il preventivo indica come gestirai i contenuti."
-      },
-      {
-        "q": "Lavorate con clienti fuori dalla mia città?",
-        "a": "Sì, lavoriamo da remoto in tutta Italia."
-      }
-    ]
   }
 }

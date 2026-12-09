@@ -20,7 +20,7 @@ const ICONS = [
 export async function generateMetadata({ params }: TermsPageProps): Promise<Metadata> {
     const { locale } = await params;
     const t = await getTranslations({ locale, namespace: 'legal.terms' });
-    return buildMetadata({ locale, path: '/terms', title: t('seoTitle') });
+    return buildMetadata({ locale, href: '/terms', title: t('seoTitle') });
 }
 
 export default async function TermsPage({ params }: TermsPageProps) {
