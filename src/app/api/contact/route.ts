@@ -15,18 +15,34 @@ import { contactSchema } from '@/lib/contact-schema';
 const MIN_FILL_MS = 3000;
 const WINDOW_MS = 10 * 60 * 1000;
 const MAX_PER_WINDOW = 5;
+const MAX_TRACKED_IPS = 5000;
+const MAX_IP_KEY_LENGTH = 64;
 const hits = new Map<string, number[]>();
 
 function rateLimited(ip: string): boolean {
     const now = Date.now();
-    const recent = (hits.get(ip) ?? []).filter((t) => now - t < WINDOW_MS);
+    const key = ip.slice(0, MAX_IP_KEY_LENGTH);
+    const recent = (hits.get(key) ?? []).filter((t) => now - t < WINDOW_MS);
     if (recent.length >= MAX_PER_WINDOW) {
-        hits.set(ip, recent);
+        hits.delete(key);
+        hits.set(key, recent);
         return true;
     }
     recent.push(now);
-    hits.set(ip, recent);
-    if (hits.size > 5000) for (const [k, v] of hits) if (v.every((t) => now - t >= WINDOW_MS)) hits.delete(k);
+    // Re-insert so Map order reflects recency (oldest first).
+    hits.delete(key);
+    hits.set(key, recent);
+    if (hits.size > MAX_TRACKED_IPS) {
+        for (const [k, v] of hits) {
+            if (v.every((t) => now - t >= WINDOW_MS)) hits.delete(k);
+        }
+        // Hard cap: evict least-recently-seen entries if expiry alone was not enough.
+        while (hits.size > MAX_TRACKED_IPS) {
+            const oldest = hits.keys().next().value;
+            if (oldest === undefined) break;
+            hits.delete(oldest);
+        }
+    }
     return false;
 }
 
